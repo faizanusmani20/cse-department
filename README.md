@@ -50,3 +50,4 @@ Script order in index.html matters: Supabase, PDF.js and pdf-lib libraries, then
 - [ ] Fix the notification alert ev3n app is closed
 - [ ] Think about new features
 - [ ] convert this into react
+- [ ] Polish the work
